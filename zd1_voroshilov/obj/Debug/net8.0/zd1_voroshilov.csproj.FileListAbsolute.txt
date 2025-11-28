@@ -1,0 +1,14 @@
+C:\Users\st310-10\Desktop\olimpiada\zd1_voroshilov\zd1_voroshilov\bin\Debug\net8.0\zd1_voroshilov.exe
+C:\Users\st310-10\Desktop\olimpiada\zd1_voroshilov\zd1_voroshilov\bin\Debug\net8.0\zd1_voroshilov.deps.json
+C:\Users\st310-10\Desktop\olimpiada\zd1_voroshilov\zd1_voroshilov\bin\Debug\net8.0\zd1_voroshilov.runtimeconfig.json
+C:\Users\st310-10\Desktop\olimpiada\zd1_voroshilov\zd1_voroshilov\bin\Debug\net8.0\zd1_voroshilov.dll
+C:\Users\st310-10\Desktop\olimpiada\zd1_voroshilov\zd1_voroshilov\bin\Debug\net8.0\zd1_voroshilov.pdb
+C:\Users\st310-10\Desktop\olimpiada\zd1_voroshilov\zd1_voroshilov\obj\Debug\net8.0\zd1_voroshilov.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st310-10\Desktop\olimpiada\zd1_voroshilov\zd1_voroshilov\obj\Debug\net8.0\zd1_voroshilov.AssemblyInfoInputs.cache
+C:\Users\st310-10\Desktop\olimpiada\zd1_voroshilov\zd1_voroshilov\obj\Debug\net8.0\zd1_voroshilov.AssemblyInfo.cs
+C:\Users\st310-10\Desktop\olimpiada\zd1_voroshilov\zd1_voroshilov\obj\Debug\net8.0\zd1_voroshilov.csproj.CoreCompileInputs.cache
+C:\Users\st310-10\Desktop\olimpiada\zd1_voroshilov\zd1_voroshilov\obj\Debug\net8.0\zd1_voroshilov.dll
+C:\Users\st310-10\Desktop\olimpiada\zd1_voroshilov\zd1_voroshilov\obj\Debug\net8.0\refint\zd1_voroshilov.dll
+C:\Users\st310-10\Desktop\olimpiada\zd1_voroshilov\zd1_voroshilov\obj\Debug\net8.0\zd1_voroshilov.pdb
+C:\Users\st310-10\Desktop\olimpiada\zd1_voroshilov\zd1_voroshilov\obj\Debug\net8.0\zd1_voroshilov.genruntimeconfig.cache
+C:\Users\st310-10\Desktop\olimpiada\zd1_voroshilov\zd1_voroshilov\obj\Debug\net8.0\ref\zd1_voroshilov.dll
